@@ -1,0 +1,4 @@
+@echo off
+cd "C:\Path\To\Your\Project\Folder"
+python gold_tracker.py
+pause
